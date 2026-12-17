@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OSMnx download cache (large, re-created automatically)
+cache/
+
+# Generated results (re-create by running the scripts)
+output/
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
